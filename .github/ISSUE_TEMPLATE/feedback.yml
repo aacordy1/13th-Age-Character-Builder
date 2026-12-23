@@ -1,0 +1,32 @@
+name: Bug report or feedback
+description: Tell us about a mistake or an idea for the character builder
+title: "[Feedback] "
+labels: ["feedback"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of report is this?
+      options:
+        - Something is broken or wrong
+        - A rule or number looks incorrect
+        - An idea or suggestion
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, or what would you like?
+      description: This report is public. Please leave out anything private.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can someone else see it?
+      description: For example, "Wizard, level 5, choose Fireball, fill the sheet". For a rules mistake, the book page helps.
+  - type: textarea
+    id: setup
+    attributes:
+      label: Character and browser
+      description: Filled in by the button in the builder. Change or delete anything you like.

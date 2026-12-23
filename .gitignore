@@ -1,0 +1,4 @@
+# Character sheet PDFs and private copies must never be published from here
+*.pdf
+*private*.html
+node_modules/
