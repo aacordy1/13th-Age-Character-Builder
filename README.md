@@ -30,7 +30,7 @@ Ability text follows the 13th Age 2e System Reference Document v2.0. Where its n
 
 ## Notices
 
-This website uses trademarks and/or copyrights owned by Fire Opal Media Inc., which are used under the Fire Opal Media Inc. 13th Age Community Use Policy. We are expressly prohibited from charging you to use or access this content. This website is not published, endorsed, or specifically approved by Fire Opal Media.
+This website uses trademarks and/or copyrights owned by Fire Opal Media Inc., which are used under the Fire Opal Media Inc., 13th Age Community Use Policy. We are expressly prohibited from charging you to use or access this content. This website is not published, endorsed, or specifically approved by Fire Opal Media.
 
 Rules text is used under the Open Game License v1.0a. See [OGL.txt](OGL.txt) for the licence and its copyright notice.
 
