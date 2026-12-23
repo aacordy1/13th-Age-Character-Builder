@@ -2961,6 +2961,8 @@ function makeClassPDF(openTab){
       var hit = numbers("Hit: " + abbr(get("Hit")), sp).slice(5), att = /([\w\/]+) \+ Level vs\. (\w+)/.exec(get("Attack"));
       var dm = /(\d+) \((\d+d\d+(?: ?\+ ?\d+)?)\)\s*([a-z]+)?/.exec(hit), wm = /Weapon/.test(sp.text) && /^(\d+d\d+(?:[+−]\d+)?) ?([a-z]+)? damage/.exec(hit);
       if (wm && derived().melee){ var wd = /(\d+)d(\d+)(?:([+−])(\d+))?/.exec(wm[1]); dm = [wm[0], String(Math.round(wd[1] * (Number(wd[2]) + 1) / 2 + (wd[4] ? (wd[3] === "+" ? 1 : -1) * wd[4] : 0))), wm[1], wm[2]]; }
+      var flat = !dm && /^(\d+) (?:([a-z]+) )?damage( of the type determined)?/.exec(hit);   // damage without dice
+      if (flat) dm = [flat[0], flat[1], flat[1], flat[3] ? "random type" : flat[2]];
       if (blk.weapon) box(blk.p, blk.weapon, sp.name, {font:"L", max:10});
       if (blk.hit) box(blk.p, blk.hit, dm ? dm[2] + (dm[3] && dm[3] !== "damage" ? " " + dm[3] : "") : capText(hit, 40), {font:"L", max:10});
       if (blk.avg && dm) box(blk.p, blk.avg, dm[1], {font:"L", q:1, max:10});
